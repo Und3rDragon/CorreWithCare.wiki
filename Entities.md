@@ -1,0 +1,1 @@
+Here will be introducing the features of certain entities
