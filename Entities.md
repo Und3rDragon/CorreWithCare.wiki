@@ -8,7 +8,7 @@ Pretty much as titled, an alpha-supported Outliner, as per requested.
 
 A new type of collectible that allows mapper to set up collectible displayers separately and keep the records in-game just like vanilla strawberries. 
 
-**The count of the collectible is reflected to a counter started with "Corre_Coins_".**
+**The count of the collectible is reflected to a counter named "Corre_Coins_{coin tag}".**
 
 If the "once per map" existence is set, the coin will disappear once they were collected.
 
