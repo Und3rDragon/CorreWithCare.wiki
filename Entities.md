@@ -14,6 +14,10 @@ If the "once per map" existence is set, the coin will disappear once they were c
 
 A customizable version of vanilla Credits, which is, also as per requested
 
+# Progress Bar Definer
+
+A controller entity that defines an easy progress bar in back-stage that allows you to toggle to appear/disappear by using a flag
+
 # Holdable Jump Through
 
 A four directional jump through that only works on holdables
