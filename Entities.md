@@ -6,7 +6,7 @@ Pretty much as titled, an alpha-supported Outliner, as per requested.
 
 # Collectible Coin
 
-A new type of collectible that allows mapper to set up collectible displayers separately and keep the records in-game just like vanilla strawberries.
+A new type of collectible that allows mapper to set up collectible displayers separately and keep the records in-game just like vanilla strawberries. The count of the collectible is reflected to a counter started with "Corre_Coins_".
 
 If the "once per map" existence is set, the coin will disappear once they were collected.
 
