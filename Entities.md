@@ -8,6 +8,10 @@ Pretty much as titled, an alpha-supported Outliner, as per requested.
 
 A new type of collectible that allows mapper to set up collectible displayers separately and keep the records in-game just like vanilla strawberries.
 
+# Collectible Coin Marker
+
+A controller entity that defines the sprite of the collectible that appears on the strawberry banner.
+
 If the "once per map" existence is set, the coin will disappear once they were collected.
 
 # Custom Credits
