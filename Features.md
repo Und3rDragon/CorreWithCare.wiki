@@ -1,4 +1,5 @@
 # Dialog Choices
+
 Ever used Lua Cutscene? Ever used Prismatic Helper for cutscenes?
 
 If so, you'll know that there is no choice option inside Prismatic Helper... That's inconvenient.
@@ -46,4 +47,16 @@ endDialog=
 You know what? I think I'm okay with not having a conversation.
 [theo right concerned]
 What?
+```
+
+# Map Icon Size Unlock
+
+Generally when you have a map icon bigger than 200px squared, it'd be scaled automatically to fit the maximum size, which sometimes, is inconvenient.
+
+So, now the feature is updated as per requested to "unlock the map icon size".
+
+The usage is pretty simple: Put this into your MapName.meta.yaml:
+
+```YAML
+UnlockIconSize: true
 ```
