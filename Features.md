@@ -49,6 +49,21 @@ You know what? I think I'm okay with not having a conversation.
 What?
 ```
 
+# Dialog Session Setting
+
+Set a session value (slider / counter) by using:
+
+```
+{corre_setslider slider_name value}
+{corre_setcounter counter_name value}
+```
+
+For example:
+```
+{corre_setslider sliderA 5.5}
+{corre_setcounter counterB 2}
+```
+
 # Map Icon Size Unlock
 
 Generally when you have a map icon bigger than 200px squared, it'd be scaled automatically to fit the maximum size, which sometimes, is inconvenient.
