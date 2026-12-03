@@ -59,3 +59,13 @@ A sample entity combining some part of FrostHelper Custom Dream Block features w
 # Sample Heart Gate
 
 A sample Collectable gate, that can unlock from either side, including horizontal and vertical versions, unlocking for different collectables or occaasions, etc.
+
+# Trigger Triggerer
+
+A pin entity that activates any trigger it pinned once certain condition is met:
+
+On Flags: Conditions like `flagA, flagB, !flagC` is matched, flags begin with '!' means inverted
+
+On Counter: Condition like `someCounter == 1` is matched
+
+On Slider: Condition like `someSlider >= 3.5` is matched
