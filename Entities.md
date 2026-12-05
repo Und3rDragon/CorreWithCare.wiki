@@ -40,6 +40,10 @@ A four directional jump through that only works on holdables
 
 Config the lightning appearances in a whole map, or in a room, or by being placed on, or by IDs
 
+# Particle Detonator
+
+Sort of like FemtoHelper's Particle Emitter, but instead of growing particles continuously, it causes an explosion of particles every time the flag turns on, supporting dynamic particle arrays, and many adjustable parameters
+
 # Progress Bar Definer
 
 A controller entity that defines an easy progress bar in back-stage that allows you to toggle to appear/disappear by using a flag
