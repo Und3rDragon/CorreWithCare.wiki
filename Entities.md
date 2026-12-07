@@ -60,6 +60,10 @@ A sample entity that provided some mix-up features from several general used typ
 
 A sample entity combining some part of FrostHelper Custom Dream Block features with Communal Helper Dream Move Block, providing some mixed effects as per requested.
 
+# Sample Endscreen Controller
+
+A sample entity based on XaphanHelper's Custom Endscreen Controller, but providing a new layering system, allowing setting up parallaxes and positions of each layer for extended uses
+
 # Sample Heart Gate
 
 A sample Collectable gate, that can unlock from either side, including horizontal and vertical versions, unlocking for different collectables or occaasions, etc.
