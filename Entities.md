@@ -68,6 +68,10 @@ A sample entity based on XaphanHelper's Custom Endscreen Controller, but providi
 
 A sample Collectable gate, that can unlock from either side, including horizontal and vertical versions, unlocking for different collectables or occaasions, etc.
 
+# Sample Slope
+
+An experimental slope branched from XaphanHelper Slope, try adapting the tileset templates and custom slope angles, including some other features etc.
+
 # Trigger Triggerer
 
 A pin entity that activates any trigger it pinned once certain condition is met:
